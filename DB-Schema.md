@@ -1,0 +1,1 @@
+![](https://github.com/flow-state-15/mod-5-extra-resources/blob/main/assets/dbschemas/airbnb.jpg?raw=true)
